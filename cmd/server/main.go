@@ -100,6 +100,7 @@ func main() {
 	{
 		admin.GET("/providers", adminH.GetProviders)
 		admin.POST("/routes/weights", adminH.UpdateWeights)
+		admin.POST("/routes/weight", adminH.UpdateWeight)
 		admin.POST("/cache/clear", adminH.ClearCache)
 		admin.GET("/stats", adminH.GetStats)
 		admin.GET("/distribution", adminH.GetDistribution)
